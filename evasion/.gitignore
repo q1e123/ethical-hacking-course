@@ -1,0 +1,2 @@
+# Generated Wazuh TLS certs/keys — regenerate with generate-indexer-certs.yml
+wazuh/config/wazuh_indexer_ssl_certs/

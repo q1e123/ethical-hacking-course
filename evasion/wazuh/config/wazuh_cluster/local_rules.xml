@@ -1,0 +1,15 @@
+<!-- Lab custom rules -->
+<group name="malware,syscheck,">
+
+  <!-- FIM saw a file (added/modified) whose SHA256 is in the known-bad hash
+       list (etc/lists/malware-hashes) — a malware sample on a monitored host. -->
+  <rule id="100200" level="12">
+    <if_sid>554,550</if_sid>
+    <list field="sha256" lookup="match_key">etc/lists/malware-hashes</list>
+    <description>Malware detected: known-bad SHA256 ($(sha256)) at $(file)</description>
+    <mitre>
+      <id>T1204.002</id>
+    </mitre>
+  </rule>
+
+</group>
